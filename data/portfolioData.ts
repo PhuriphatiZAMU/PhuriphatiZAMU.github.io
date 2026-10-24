@@ -19,6 +19,23 @@ export interface SkillCategory {
   skills: { name: string; level: number; iconName?: string }[];
 }
 
+export interface CarouselItem {
+  id: string;
+  index: number;
+  title: string;
+  titleTh: string;
+  subtitleEn: string;
+  subtitleTh: string;
+  descriptionEn: string;
+  descriptionTh: string;
+  badge: string;
+  category: string;
+  image: string;
+  tags: string[];
+  repoUrl: string;
+  demoUrl?: string;
+}
+
 export const PORTFOLIO_DATA = {
   profile: {
     username: 'PhuriphatTyPeZ3r0',
@@ -41,7 +58,6 @@ export const PORTFOLIO_DATA = {
     academicYear: 'Year 3 (2026 / ภาคการศึกษา 1/2569)',
     location: 'Nonthaburi / Bangkok, Thailand',
     email: 'phuriphathem@gmail.com',
-    phone: '+66 64 340 8651',
     portfolioUrl: 'https://portfolio-phuriphatizamus-projects.vercel.app',
   },
 
@@ -82,11 +98,11 @@ export const PORTFOLIO_DATA = {
       color: '#e4405f',
     },
     {
-      name: 'NGL',
-      url: 'https://ngl.link/arm_phx',
+      name: 'Email',
+      url: 'mailto:phuriphathem@gmail.com',
       icon: 'envelope',
-      handle: 'arm_phx',
-      color: '#f43f5e',
+      handle: 'phuriphathem@gmail.com',
+      color: '#06b6d4',
     },
   ],
 
@@ -227,11 +243,102 @@ export const PORTFOLIO_DATA = {
   ],
 
   carouselItems: [
-    { id: 1, title: 'FIFA 22 // 2021-22', subtitle: 'Premier League Champions Trophy Ceremony // Etihad Stadium', image: '/images/mancity_fifa22.jpg' },
-    { id: 2, title: 'FIFA 23 // 2022-23', subtitle: 'The Historic Treble // UEFA Champions League Istanbul Walkout', image: '/images/mancity_fifa23.jpg' },
-    { id: 3, title: 'EA SPORTS FC 24 // 2023-24', subtitle: 'Erling Haaland Iconic Celebration // Manchester Derby 1-0', image: '/images/mancity_fc24.jpg' },
-    { id: 4, title: 'EA SPORTS FC 25 // 2024-25', subtitle: 'Kevin De Bruyne PlayStyle+ & FC IQ // Matchplay Simulation', image: '/images/mancity_fc25.jpg' },
-    { id: 5, title: 'EA SPORTS FC 26 // 2025-26', subtitle: 'Next-Gen 4K Matchplay // Manchester City Sky Blue Dynasty', image: '/images/mancity_fc26.jpg' },
+    {
+      id: 'app-rov-tournament',
+      index: 1,
+      title: 'RoV Tournament Platform',
+      titleTh: 'แพลตฟอร์มบริหารทัวร์นาเมนต์ RoV',
+      subtitleEn: 'Live Brackets & Esports Admin Controls',
+      subtitleTh: 'สายการแข่งสด & ระบบบริหารจัดการแมตช์อีสปอร์ต',
+      descriptionEn: 'Official tournament management web application with live brackets, automated match schedules, real-time results, and admin broadcast controls.',
+      descriptionTh: 'เว็บแอปพลิเคชันบริหารจัดการทัวร์นาเมนต์อีสปอร์ต RoV พร้อมสายการแข่งสด บันทึกผลแมตช์ และแดชบอร์ดผู้ดูแลระบบ',
+      badge: 'Pin #1',
+      category: 'Full-Stack Web',
+      image: '/images/projects/rov-tournament.png',
+      tags: ['Next.js 15', 'Turbopack', 'Supabase', 'Tailwind CSS', 'TypeScript'],
+      repoUrl: 'https://github.com/PhuriphatTyPeZ3r0/App-RoV-Tournament-Platform-2026',
+      demoUrl: 'https://ro-v-sn-tournament-official.vercel.app',
+    },
+    {
+      id: 'app-ckd-diet',
+      index: 2,
+      title: 'CKD Diet Tracker PWA',
+      titleTh: 'เว็บแอปติดตามโภชนาการโรคไตเรื้อรัง',
+      subtitleEn: 'Healthcare Progressive Web App & Nutrition AI',
+      subtitleTh: 'เว็บแอปสุขภาพคำนวณและติดตามโภชนาการโรคไตเรื้อรัง',
+      descriptionEn: 'Healthcare web platform assisting Chronic Kidney Disease patients in tracking daily sodium, potassium, and phosphorus intake with clinical thresholds.',
+      descriptionTh: 'เว็บแอปพลิเคชันเพื่อสุขภาพ ช่วยผู้ป่วยโรคไตเรื้อรังคำนวณและติดตามปริมาณโซเดียม โพแทสเซียม และฟอสฟอรัสรายวันตามเกณฑ์การแพทย์',
+      badge: 'Pin #2',
+      category: 'Healthcare PWA',
+      image: '/images/projects/ckd-diet.png',
+      tags: ['Next.js', 'Express API', 'Nutrition Engine', 'PWA', 'Tailwind'],
+      repoUrl: 'https://github.com/PhuriphatTyPeZ3r0/App-CKD-Diet-Tracker-2026',
+      demoUrl: 'https://ckd-diet-tracker.vercel.app',
+    },
+    {
+      id: 'course-1322305-iot',
+      index: 3,
+      title: 'IoT Telemetry Suite',
+      titleTh: 'ระบบโทรมาตร IoT ครบวงจร (วิชา 1322305)',
+      subtitleEn: 'SmartHome, Nurse Station & Ward Telemetry over MQTT',
+      subtitleTh: 'ระบบควบคุมไฟอัจฉริยะ & จอภาพโทรมาตรสถานีพยาบาล',
+      descriptionEn: 'Consolidated IoT suite integrating SmartHome LED Control, Nurse Station Telemetry Monitor, and Patient Alert Ward Dashboard over MQTT and ESP32.',
+      descriptionTh: 'ชุดโครงงาน IoT ผสานระบบควบคุมไฟอัจฉริยะ, จอภาพโทรมาตรสถานีพยาบาล และแดชบอร์ดแจ้งเตือนหอผู้ป่วย ผ่าน MQTT และ ESP32',
+      badge: 'Pin #3',
+      category: 'IoT & Telemetry',
+      image: '/images/projects/iot-telemetry.png',
+      tags: ['ESP32', 'C/C++', 'MQTT', 'React', 'Firebase RTDB', 'Hardware'],
+      repoUrl: 'https://github.com/PhuriphatTyPeZ3r0/Course-1322305-Microprocessor-and-Internet-of-Things',
+      demoUrl: 'https://github.com/PhuriphatTyPeZ3r0/Course-1322305-Microprocessor-and-Internet-of-Things',
+    },
+    {
+      id: 'ai-hand-to-text',
+      index: 4,
+      title: 'AI Hand Gesture to Text',
+      titleTh: 'ระบบปัญญาประดิษฐ์แปลงภาษามือเป็นข้อความ',
+      subtitleEn: 'Real-time Computer Vision at 30 FPS with MediaPipe & CNN',
+      subtitleTh: 'แปลงภาษามือแบบเรียลไทม์ 30 FPS ด้วย Keras CNN',
+      descriptionEn: 'Real-time Computer Vision system translating sign language gestures into text at 30 FPS using MediaPipe Hand Landmarker and deep Keras CNN.',
+      descriptionTh: 'ระบบ Computer Vision แปลงท่าทางภาษามือแบบเรียลไทม์เป็นข้อความด้วยความเร็ว 30 FPS ใช้ MediaPipe Hand Landmarker ร่วมกับโครงข่าย Keras CNN',
+      badge: 'Pin #4',
+      category: 'AI & Computer Vision',
+      image: '/images/projects/ai-hand-to-text.png',
+      tags: ['Python', 'MediaPipe', 'Keras CNN', 'OpenCV', 'Computer Vision'],
+      repoUrl: 'https://github.com/PhuriphatTyPeZ3r0/AI-Hand-to-Text-2026',
+      demoUrl: 'https://github.com/PhuriphatTyPeZ3r0/AI-Hand-to-Text-2026',
+    },
+    {
+      id: 'app-mangify-reader',
+      index: 5,
+      title: 'Mangify Modern Manga Reader',
+      titleTh: 'เว็บแอปพลิเคชันอ่านการ์ตูนมังงะ Mangify',
+      subtitleEn: '4 Themed Viewports, Fast Cloud Streaming & Bookmarks',
+      subtitleTh: 'ปรับแต่งธีมการอ่าน 4 รูปแบบ โหลดภาพความเร็วสูง',
+      descriptionEn: 'Ultra-fast entertainment web app featuring 4 reading viewport themes, keyboard navigation, chapter bookmarks, and responsive image streaming.',
+      descriptionTh: 'เว็บแอปพลิเคชันอ่านมังงะและคอมมูนิตี้ ปรับแต่งธีมการอ่านได้ 4 รูปแบบ รองรับคีย์ลัด แดชบอร์ดคั่นหน้า และการโหลดรูปภาพความเร็วสูง',
+      badge: 'Pin #5',
+      category: 'Web App & Reader UX',
+      image: '/images/projects/mangify-reader.png',
+      tags: ['Next.js 16', 'React 19', 'Supabase Auth', 'Cloud Storage', 'Tailwind'],
+      repoUrl: 'https://github.com/PhuriphatTyPeZ3r0/App-Mangify-Reader-2026',
+      demoUrl: 'https://mangify-lime.vercel.app',
+    },
+    {
+      id: 'web-personal-portfolio',
+      index: 6,
+      title: 'Phuriphat Flagship Portfolio',
+      titleTh: 'เว็บไซต์พอร์ตโฟลิโอวิศวกรคอมพิวเตอร์และ AI ประจำตัว',
+      subtitleEn: 'Hybrid Sci-Fi Cockpit with 3D WebGL & 27 Repositories',
+      subtitleTh: 'เว็บพอร์ตโฟลิโอหลักประจำตัวสไตล์ Hybrid Sci-Fi HUD',
+      descriptionEn: 'Unified Flagship Developer Portfolio & 3D Interactive Cyber Cockpit built with Next.js 15 App Router, React 19, Tailwind CSS v4, Three.js 3D WebGL, and comprehensive 27-repository showcase.',
+      descriptionTh: 'เว็บพอร์ตโฟลิโอหลักประจำตัวสไตล์ Hybrid Sci-Fi HUD รวมผลงาน 27 คลังรหัส พร้อมลูกโลก 3D WebGL, วงล้อ 3 มิติ และระบบสลับภาษา TH/EN',
+      badge: 'Flagship ★',
+      category: '3D WebGL Portfolio',
+      image: '/images/projects/flagship-portfolio.png',
+      tags: ['Next.js 15', 'Three.js', 'React 19', 'WebGL', 'Tailwind v4'],
+      repoUrl: 'https://github.com/PhuriphatTyPeZ3r0/Web-Personal-Portfolio-2026',
+      demoUrl: 'https://portfolio-phuriphatizamus-projects.vercel.app',
+    },
   ],
 
   projects: [

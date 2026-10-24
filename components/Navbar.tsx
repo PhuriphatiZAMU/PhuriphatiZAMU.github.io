@@ -31,7 +31,7 @@ export const Navbar = () => {
     { href: '#education', labelEn: 'Education', labelTh: 'การศึกษา' },
     { href: '#skills', labelEn: 'Skills', labelTh: 'ทักษะ' },
     { href: '#projects', labelEn: 'Projects', labelTh: 'ผลงาน' },
-    { href: '#interests-3d', labelEn: '3D Gallery', labelTh: 'แกลเลอรี 3D' },
+    { href: '#interests-3d', labelEn: '3D Showcase', labelTh: 'ผลงาน 3D' },
   ];
 
   return (
